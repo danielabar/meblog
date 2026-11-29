@@ -73,7 +73,9 @@ That prompt was the starting point. Over several sessions Claude turned it into 
 
 **Collect**
 
-A script reads the feeds of over 100 sources listed in `sources.toml`: This includes national broadcasters, newspapers, regional papers, French-language outlets, independent outlets, government and parliamentary sources, political parties, unions and other organizations.
+A script reads the feeds of over 100 sources listed in `sources.toml`. They come in two kinds. Most are news outlets: national broadcasters, newspapers, regional papers, French-language and other outlets. The rest are primary sources, which are the records themselves rather than someone's report of them. This includes: Statistics Canada releases, Bank of Canada announcements, and Supreme Court of Canada judgments. Political parties, unions and other organizations are also included for their official statements.
+
+This is where the agent does more than summarize other people's reporting. Court rulings and statistics releases are long and dense, and most people don't have time to read them. The agent reads the ruling or release itself and checks the outlets' wording against it. For example, the November 27 episode covered the Supreme Court's decision on Quebec's Bill 21, the province's 2019 secularism law that bars some public employees from wearing religious symbols at work. Canadian Press described the provision the court struck down as a ban on religious symbols for members of the National Assembly. However, the agent also read the court's summary and the full reasons, and found that the struck provision is the rule against covering the face. The agent reported on this detail from the Supreme Court rather than the Canadian Press version.
 
 **Choose**
 
@@ -204,6 +206,5 @@ The script is checked by a second AI session, not by a person. The rules catch a
 
 ## TODO
 
-- in sources: distinguish between "news outlet" vs "primary" like statistics canada, federal court docs, others? is this distinguished in `scripts/sources.toml`?
 - explain why not sharing the code - fyi written in python with manim for animations, not so important when ai agents are writing the code, judge more by the outcome than the code
 - conclusion needs work
