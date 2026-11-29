@@ -152,6 +152,10 @@ The saved sentence times drive the animation, so a picture appears when the sent
 
 Each episode comes in under ten minutes. The rules give a word budget of about 100 to 200 spoken words per story, which the voice reads at roughly 150 words a minute, so a day fits five to eight stories.
 
+<aside class="markdown-aside">
+Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together. I'm not sharing code snippets because I don't think they matter much here. We now live in an age where AI agents can write code very well, so the code is no longer where the value is.
+</aside>
+
 ## Putting it on YouTube
 
 Once it worked, I decided to share the episodes as a YouTube channel. That meant a name and a look. I chose "Canada in Ten", and Claude drafted logo options. I asked for a clock with a maple leaf, and I had the idea that the opening should draw the clock's red arc from zero to ten minutes while the voice says the name and the tagline, "Today's Canadian news in under ten minutes."
@@ -203,8 +207,8 @@ The script is checked by a second AI session, not by a person. The rules catch a
 - feel informed without spending hours in clickbait
 - satisfying to have an idea and be able to build it in a reasonable amount of time (before AI something like this would have been months long side project or maybe never have time at all)
 - encourage readers to explore try out build their ideas that might not have seemed practical before, maybe now it is
+- What I brought was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. It is closer to being a product manager than a programmer.
 
 ## TODO
 
-- explain why not sharing the code - fyi written in python with manim for animations, not so important when ai agents are writing the code, judge more by the outcome than the code
 - conclusion needs work
