@@ -156,7 +156,7 @@ Each episode comes in under ten minutes. The rules give a word budget of about 1
 Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together. I'm not sharing code snippets because I don't think they matter much here. We now live in an age where AI agents can write code very well, so the code is no longer where the value is.
 </aside>
 
-## Putting it on YouTube
+## Publishing to YouTube
 
 Once it worked, I decided to share the episodes as a YouTube channel. That meant a name and a look. I chose "Canada in Ten", and Claude drafted logo options. I asked for a clock with a maple leaf, and I had the idea that the opening should draw the clock's red arc from zero to ten minutes while the voice says the name and the tagline, "Today's Canadian news in under ten minutes."
 
@@ -202,13 +202,10 @@ The rule that every story needs an official record or two separate outlets keeps
 
 The script is checked by a second AI session, not by a person. The rules catch a lot, but mistakes can still get through.
 
-## What changed for me
+## Ten Minutes a Day
 
-- feel informed without spending hours in clickbait
-- satisfying to have an idea and be able to build it in a reasonable amount of time (before AI something like this would have been months long side project or maybe never have time at all)
-- encourage readers to explore try out build their ideas that might not have seemed practical before, maybe now it is
-- What I brought was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. It is closer to being a product manager than a programmer.
+Now I spend about ten minutes watching an episode, and I know what happened in Canada that day. It feels like the calm, quick way of being informed that I remembered from the old evening news.
 
-## TODO
+Working on this project has also changed how I think about my work as a software engineer. I didn't write or review any of the code on this project. What I contributed was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. If writing code is no longer the main part of the job, what remains is deciding what is worth building and guiding the process.
 
-- conclusion needs work
+Episodes are published daily on the [Canada in Ten](https://www.youtube.com/channel/UCyqWQCSnVJkdx8jPXwPYBYA) YouTube channel.
