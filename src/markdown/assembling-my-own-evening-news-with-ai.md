@@ -192,6 +192,8 @@ The last manual chore was uploading. For every episode I had to upload the video
 
 The show is clearly labelled as AI-made. Every description says that an AI assistant compiles the episode and that the narration is a synthetic voice, and the upload is flagged to YouTube as containing synthetic media.
 
+Episodes are published daily on the [Canada in Ten](https://www.youtube.com/channel/UCyqWQCSnVJkdx8jPXwPYBYA) YouTube channel.
+
 ## Limitations
 
 This process has some shortcomings. It mostly reads what free web pages will serve. Many outlets are behind a paywall, so for those it often gets the headline and not much else. Paying for some subscriptions would give it more to choose from.
@@ -205,5 +207,3 @@ I watch each video before making it public, but I don't double-check every claim
 Now I spend about ten minutes watching an episode, and I know what happened in Canada that day. It feels like the calm, quick way of being informed that I remembered from the old evening news.
 
 Working on this project has also changed how I think about my work as a software engineer. I didn't write or review any of the code on this project. What I contributed was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. If writing code is no longer the main part of the job, what remains is deciding what is worth building and guiding the process.
-
-Episodes are published daily on the [Canada in Ten](https://www.youtube.com/channel/UCyqWQCSnVJkdx8jPXwPYBYA) YouTube channel.
