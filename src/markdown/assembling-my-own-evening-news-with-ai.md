@@ -95,11 +95,20 @@ A claim is one fact the narration will state, such as who said what, a number, o
   "text": "Cleveland-Cliffs chief executive Lourenco Goncalves said in a television interview that he bought Stelco because it was undercutting his company's prices in the United States.",
   "status": "single",
   "basis": "statement",
-  "sources": [{"ref": "article:stelco-update__cbc", "quote": "..."}]
+  "sources": [
+    {
+      "ref": "article:stelco-update__cbc",
+      "quote": "I bought Stelco because I could not afford anymore having Stelco flooding the market here in the United States to the detriment of my own company"
+    },
+    {
+      "ref": "article:stelco-update__cp",
+      "quote": "Goncalves says he bought Stelco because the Canadian company was flooding the U.S. market with steel and undercutting prices."
+    }
+  ]
 }
 ```
 
-Each story has one file holding all of its claims. A claim is `agreed` when an official record or two outlets with different owners support it, and `single` when only one does; a `single` claim is worded as what a person or group said, never as plain fact.
+Each story has one file holding all of its claims. A claim is `agreed` when an official record or two outlets with different owners support it, and `single` when only one does. Something a person or group said about their own actions or plans stays `single` even if several outlets quote it, because it all comes from one speaker. A `single` claim is worded as what that person or group said, never as plain fact.
 
 **Search for other perspectives**
 
