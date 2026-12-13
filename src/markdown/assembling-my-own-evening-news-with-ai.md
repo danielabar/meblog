@@ -2,7 +2,7 @@
 title: "Assembling My Own Evening News With AI"
 featuredImage: "../images/news-ai-jonathan-gong-izRQ870yJO8-unsplash.jpg"
 description: "Tired of clickbait and one-sided news, I had an AI assistant read over 100 Canadian sources each day and assemble a ten-minute video of just the facts. Here's how it works."
-date: "2026-12-01"
+date: "2026-12-20"
 category: "productivity"
 related:
   - "The Code-Adjacent Power of AI"
