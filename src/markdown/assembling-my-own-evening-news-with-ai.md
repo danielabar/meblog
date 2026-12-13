@@ -87,7 +87,7 @@ From that list, Claude picks the day's stories: national first, then provincial 
 
 **Record claims**
 
-A claim is one fact the script will state, such as who said what, a number, or a date. Claude writes each claim to a file with its source and the exact words on the page that support it. A script then checks that those words really are on the saved page. Below is one claim from the Stelco story's file, `episodes/2026-10-28/stories/stelco-update.json`:
+A claim is one fact the narration will state, such as who said what, a number, or a date. Claude writes each claim to a file with its source and the exact words on the page that support it. A Python check then confirms that those words really are on the saved page. Below is one claim from the Stelco story's file, `episodes/2026-10-28/stories/stelco-update.json`:
 
 ```json
 {
@@ -117,7 +117,7 @@ When someone is quoted on screen, Claude looks for a licensed photo first, from 
 
 **Review**
 
-A subagent reviews the script: It starts fresh with none of the first one's notes or reasoning, so it judges only what the first one wrote. It checks the script against the rules and writes a report, and the main Claude session fixes what it finds.
+A subagent reviews the narration: It starts fresh with none of the first one's notes or reasoning, so it judges only what the first one wrote. It checks the narration against the rules and writes a report, and the main Claude session fixes what it finds.
 
 For example, in a story about a student march in Montreal. The draft said:
 
@@ -135,7 +135,7 @@ Note the subtle but important change: "*what the organizers call government aust
 
 **Build**
 
-After the narration script has been reviewed and updated, a text-to-speech (TTS) model reads it aloud. Claude looked at several free options and recommended [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small open model (about 82 million parameters, Apache 2.0 licence) that runs on my laptop with no cloud service. It reads the script one sentence at a time and saves how long each sentence takes. Since the voice sometimes mispronounces names, each episode has a `pronunciations.json` that maps a words to their phoenetics, for example:
+After the narration has been reviewed and updated, a text-to-speech (TTS) model reads it aloud. Claude looked at several free options and recommended [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small open model (about 82 million parameters, Apache 2.0 licence) that runs on my laptop with no cloud service. It reads the narration one sentence at a time and saves how long each sentence takes. Since the voice sometimes mispronounces names, each episode has a `pronunciations.json` that maps a words to their phoenetics, for example:
 
 ```json
 {
