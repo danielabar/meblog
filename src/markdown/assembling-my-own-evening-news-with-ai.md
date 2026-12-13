@@ -14,11 +14,11 @@ There used to be a simple way to keep up with the news. After work, around 6 or 
 
 Now news is available and pushed 24/7, on smart phones and social media. A lot of what looks like news is written to get a click, rather than to inform. I may be looking at the past with rose-tinted glasses, but I seem to recall the news of decades past being primarily to inform, and stating multiple viewpoints, leaving it up to the audience to decide what to think. Things feel very different now.
 
-For the last few years I wondered whether I could make a version of that old evening news myself. Recently I did: a daily news video of about ten minutes, made by an AI agent and the scripts it wrote, from scouring and summarizing multiple sources. First, why I wanted it, then how it works.
+For the last few years I wondered whether I could make a version of that old evening news myself. Now I have. It's a daily 10-minute video about the news in Canada. An AI agent reads many sources, summarizes the day's stories, and builds the video using scripts it wrote. This post explains why I wanted it and how it works.
 
 ## Tuning Out
 
-Here's what I think went wrong, roughly in the order it happened.
+Before getting into how the video gets made, let's take a few steps back and look at how reporting and watching the news has changed over the past few decades.
 
 **24-hour news:** CNN launched on June 1, 1980, as the first 24-hour news network, and it became the model during the [1991 Gulf War](https://www.mediapost.com/publications/article/352064/continuous-cable-news-was-created-40-years-ago-thi.html). Canada followed: [CBC Newsworld in 1989](https://amp.cbc.ca/archives/when-cbc-newsworld-launched-in-1989-1.4763338) and the CTV news channel in 1997. Fox News and MSNBC both arrived in 1996. A channel that is on all day needs something to say all day, even when nothing new has happened.
 
@@ -156,7 +156,7 @@ Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), wit
 
 ## What It Looks Like
 
-While the narration tells the story, the video has a few features that illustrate particular aspects of it. Below are a few examples:
+The video uses a handful of visual techniques to illustrate what the narration describes:
 
 **Two sides of a dispute.** When a story has two parties disagreeing, each gets its own half of the screen, with a portrait and a quote. In the November 11 episode, a story about Quebec's letters to U.S. officials shows Prime Minister Mark Carney on the left and Premier Paul St-Pierre Plamondon on the right.
 
