@@ -79,7 +79,7 @@ This is where the agent does more than summarize other people's reporting. Court
 
 **Choose**
 
-From that list, Claude picks the day's stories: national first, then provincial and municipal, with a spread across provinces. Its rules decide what runs:
+From everything collected, Claude picks the day's stories, usually eight or nine: national first, then provincial and municipal, with a spread across provinces. Its rules decide what runs:
 - A story needs an official record or two independent owners. Two outlets with the same owner count as one, and wire copy counts as one however many sites print it.
 - Only today's news, and nothing repeated from the last three days unless there is a real update.
 - Facts that happened, not forecasts. A scheduled event can be stated as scheduled, such as a vote on the calendar.
@@ -113,7 +113,7 @@ Claude writes each story sentence by sentence in plain spoken words, with number
 
 **Photos**
 
-When someone is quoted on screen, Claude looks for a licensed photo first, from Wikipedia and Wikimedia Commons. If that fails, or the photo is old, it falls back to Duck Duck Go image search. If a company is being referred to it will search for their official logo to display.
+When someone is quoted on screen, Claude looks for a licensed photo first, from Wikipedia and Wikimedia Commons. If that fails, or the photo is old, it falls back to DuckDuckGo image search. If a company is being referred to it will search for their official logo to display.
 
 **Review**
 
@@ -149,8 +149,6 @@ After the narration has been reviewed and updated, a text-to-speech (TTS) model 
 ```
 
 The saved sentence times drive the animation, so a picture appears when the sentence that names it starts. Claude renders a quick low-resolution version, turns it into contact sheets (a grid of frames), and looks for text running into other text or off the edge of the screen. Then it renders the final 1080p video, and ffmpeg joins the picture and the audio and adds the chapter markers.
-
-Each episode comes in under ten minutes. The rules give a word budget of about 100 to 200 spoken words per story, which the voice reads at roughly 150 words a minute, so a day fits five to eight stories.
 
 <aside class="markdown-aside">
 Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together. I'm not sharing code snippets because I don't think they matter much here. We now live in an age where AI agents can write code very well, so the code is no longer where the value is.
