@@ -26,7 +26,7 @@ Here's what I think went wrong, roughly in the order it happened.
 
 **The internet, social media, smart phones, unlimited data:** Facebook introduced the [News Feed in 2006](https://digiday.com/publishers/showing-people-want-timeline-facebooks-recent-news-feed-tweaks/) and the Like button in 2009. The iPhone arrived in 2007. A story could now reach you wherever you were, all day, and every outlet was competing with every other outlet, and with your friends' posts, for the same few seconds of attention. A [2017 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514704) of more than half a million tweets found that each moral-emotional word in a message raised how much it was shared by about 20 percent. A [2018 study in *Science*](https://mitsloan.mit.edu/press/false-news-spreads-widely-and-easily) found that false news spread farther and faster than true news on Twitter. The incentive to alarm or anger people got baked into the system.
 
-**Opinion mixed with reporting:** For a long time newspapers kept opinion and editorializing in a dedicated Op-Ed section, *separate* from the reporting section. My feeling is that over the last decade or so this line has blurred. This [2018 Pew survey](https://www.journalism.org/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/) found that only 26 percent of Americans correctly labeled five plainly factual news statements as factual, and they leaned toward calling statements they agreed with "factual".
+**Opinion mixed with reporting:** For a long time newspapers kept opinion and editorializing in a dedicated Op-Ed section, *separate* from the reporting section. My feeling is that this line has blurred. A [2019 RAND study](https://www.rand.org/pubs/research_reports/RR2960.html) of U.S. news found that newspapers made a modest shift toward more subjective reporting after 2000. It also found that cable news is more subjective than broadcast TV news, and online news more than print. Readers don't easily tell the two apart either. In a [2018 Pew survey](https://www.pewresearch.org/journalism/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/), only 26 percent of Americans correctly identified all five factual statements, and people leaned toward calling statements that favored their side "factual".
 
 **Predictions:** Another kind of story I have become wary of is the prediction. "Expert says AI could take all jobs by 2030." "Analysts expect the Bank of Canada to hike interest rates." These kind of headlines have the shape of news but no event behind them. They're written to make you worry or hope, which is essentially clickbait. In my experience predictions nearly always turn out wrong, and nobody goes back to say so. I wrote about this in [AI Forecasts, Fear, and Focus](../ai-forecasts-fear-and-focus).
 
@@ -200,7 +200,7 @@ This process has some shortcomings. It mostly reads what free web pages will ser
 
 The rule that every story needs an official record or two separate outlets keeps out things that rest on one outlet's word. The same rule can also drop a real story that only one reporter has covered so far.
 
-The script is checked by a second AI session, not by a person. The rules catch a lot, but mistakes can still get through.
+I watch each video before making it public, but I don't double-check every claim. That's left to the AI agents, so mistakes can still get through.
 
 ## Ten Minutes a Day
 
