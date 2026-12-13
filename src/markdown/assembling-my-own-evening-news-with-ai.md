@@ -188,11 +188,9 @@ For the video thumbnail, Claude suggested the lead story's photo, the logo and t
 
 ![YouTube thumbnail for the November 20 episode, with the budget passing as the lead story](../images/canada-news-thumbnail.jpg "Thumbnail for the November 20 episode")
 
-The last manual chore was uploading. For every episode I had to upload the video, type the title, paste the description and upload the thumbnail by hand, and it was getting tedious. I asked if it could be automated. Claude suggested the YouTube Data API. A script now takes the video from the episode's folder and fills in the title, the description (the story list, the source links and a short "how this was made" note), the chapter markers and the thumbnail. The channel is [@CanadaInTen](https://www.youtube.com/@CanadaInTen).
+The last manual chore was uploading. For every episode I had to upload the video, type the title, paste the description and upload the thumbnail by hand, and it was getting tedious. I asked if it could be automated. Claude suggested the YouTube Data API. A script now takes the video from the episode's folder and fills in the title, the description (the story list, the source links and a short "how this was made" note), the chapter markers and the thumbnail.
 
-The show is clearly labelled as AI-made. Every description says that an AI assistant compiles the episode and that the narration is a synthetic voice, and the upload is flagged to YouTube as containing synthetic media.
-
-Episodes are published daily on the [Canada in Ten](https://www.youtube.com/channel/UCyqWQCSnVJkdx8jPXwPYBYA) YouTube channel.
+The show is clearly labelled as AI-made. Every description says that an AI assistant compiles the episode and that the narration is a synthetic voice, and the upload is flagged to YouTube as containing synthetic media. Episodes are published daily on the [Canada in Ten](https://www.youtube.com/@CanadaInTen) YouTube channel.
 
 ## Limitations
 
