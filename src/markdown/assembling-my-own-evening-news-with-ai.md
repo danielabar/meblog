@@ -151,7 +151,7 @@ After the narration has been reviewed and updated, a text-to-speech (TTS) model 
 The saved sentence times drive the animation, so a picture appears when the sentence that names it starts. Claude renders a quick low-resolution version, turns it into contact sheets (a grid of frames), and looks for text running into other text or off the edge of the screen. Then it renders the final 1080p video, and ffmpeg joins the picture and the audio and adds the chapter markers.
 
 <aside class="markdown-aside">
-Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together. I'm not sharing code snippets because I don't think they matter much here. We now live in an age where AI agents can write code very well, so the code is no longer where the value is.
+Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together.
 </aside>
 
 ## What it looks like
@@ -206,4 +206,4 @@ I watch each video before making it public, but I don't double-check every claim
 
 Now I spend about ten minutes watching an episode, and I know what happened in Canada that day. It feels like the calm, quick way of being informed that I remembered from the old evening news.
 
-Working on this project has also changed how I think about my work as a software engineer. I didn't write or review any of the code on this project. What I contributed was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. If writing code is no longer the main part of the job, what remains is deciding what is worth building and guiding the process.
+Working on this project has also changed how I think about my work as a software engineer. I didn't write or review any of the code. What I contributed was the idea, the rules for what counts as a fair story, and the judgment to tell whether an episode is any good. If writing code is no longer the main part of the job, what remains is deciding what is worth building and guiding the process.
