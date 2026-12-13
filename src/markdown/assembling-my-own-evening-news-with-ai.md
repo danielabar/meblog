@@ -38,7 +38,7 @@ I was one of those people. I had tuned out almost all news except tech. If you o
 
 One day I discovered [The NewsWorthy](https://www.thenewsworthy.com/), a podcast whose tagline is "fast, fair, fun". The host is a former TV news reporter who left a ten-year career in 2017 to start it. The episodes are under ten minutes, they try to cover more than one side of a story, and they do not tell you what you should think.
 
-Another influence is Paula Pant's podcast **Afford Anything**, in particular the monthly [First Friday episodes](https://affordanything.com/episodes/?search=%22First+Friday%22). They start from official numbers, such as the Bureau of Labor Statistics jobs report, and explain what the numbers mean without using them to alarm.
+Another influence is Paula Pant's podcast Afford Anything, in particular the monthly [First Friday episodes](https://affordanything.com/episodes/?search=%22First+Friday%22). They start from official numbers, such as the Bureau of Labor Statistics jobs report, and explain what the numbers mean without using them to alarm.
 
 The third is [Tech Brew Ride Home](https://www.techbrew.com/welcome), a daily tech news show that comes out in the late afternoon, after the day's headlines are out, so you can catch up on the way home from work. You hear what happened, and then you are all caught up for the day.
 
@@ -67,7 +67,7 @@ So I wrote a prompt describing the show I wanted and gave it to Claude Code (Opu
 
 For the visuals I suggested photos of the locations being covered, and a map of Canada that highlights the region where a story is unfolding and then zooms in closer.
 
-## How it works
+## How It Works
 
 That prompt was the starting point. Over several sessions Claude turned it into a runbook: a file of steps and rules it follows every day, plus Python scripts it wrote for each step. Now I type one line, "Canada news for today", and it works through these steps in order:
 
@@ -154,7 +154,7 @@ The saved sentence times drive the animation, so a picture appears when the sent
 Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together.
 </aside>
 
-## What it looks like
+## What It Looks Like
 
 While the narration tells the story, the video has a few features that illustrate particular aspects of it. Below are a few examples:
 
