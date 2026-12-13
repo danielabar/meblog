@@ -154,20 +154,6 @@ The saved sentence times drive the animation, so a picture appears when the sent
 Claude wrote this project in Python (roughly 7,000 lines across 60 scripts), with <a class="markdown-link" href="https://github.com/ManimCommunity/manim">Manim</a> for the animation, <a class="markdown-link" href="https://github.com/hexgrad/kokoro">Kokoro</a> for the voice and <a class="markdown-link" href="https://github.com/FFmpeg/FFmpeg">ffmpeg</a> to put the video together. I'm not sharing code snippets because I don't think they matter much here. We now live in an age where AI agents can write code very well, so the code is no longer where the value is.
 </aside>
 
-## Publishing to YouTube
-
-Once it worked, I decided to share the episodes as a YouTube channel. That meant a name and a look. I chose "Canada in Ten", and Claude drafted logo options. I asked for a clock with a maple leaf, and I had the idea that the opening should draw the clock's red arc from zero to ten minutes while the voice says the name and the tagline, "Today's Canadian news in under ten minutes."
-
-![Opening of the Canada in Ten episode for November 20, with the clock logo, the show name, the tagline and the date over an Ottawa background](../images/canada-news-opening.jpg "The opening of the November 20 episode")
-
-For the video thumbnail, Claude suggested the lead story's photo, the logo and the show name at the top left, the date in a red tag at the top right, and the lead story's headline in large type across the bottom. Here's the one for the November 20 episode, when the federal budget passed.
-
-![YouTube thumbnail for the November 20 episode, with the budget passing as the lead story](../images/canada-news-thumbnail.jpg "Thumbnail for the November 20 episode")
-
-The last manual chore was uploading. For every episode I had to upload the video, type the title, paste the description and upload the thumbnail by hand, and it was getting tedious. I asked if it could be automated. Claude suggested the YouTube Data API. A script now takes the video from the episode's folder and fills in the title, the description (the story list, the source links and a short "how this was made" note), the chapter markers and the thumbnail. The channel is [@CanadaInTen](https://www.youtube.com/@CanadaInTen).
-
-TODO: Mention that it's clearly marked AI generated in the description.
-
 ## What it looks like
 
 While the narration tells the story, the video has a few features that illustrate particular aspects of it. Below are a few examples:
@@ -191,6 +177,20 @@ While the narration tells the story, the video has a few features that illustrat
 **Saying what we did not find.** When a side has not been heard, the show says so explicitly. In the November 19 episode, a story about a Divorce Act study says it did not find a statement from the committee or the government on why some clauses were removed.
 
 ![Panel reading "We did not find a statement on why the clauses were removed" over a photo of the Justice Minister](../images/canada-news-not-found.jpg "A scene that says what was not found")
+
+## Publishing to YouTube
+
+Once it worked, I decided to share the episodes as a YouTube channel. That meant a name and a look. I chose "Canada in Ten", and Claude drafted logo options. I asked for a clock with a maple leaf, and I had the idea that the opening should draw the clock's red arc from zero to ten minutes while the voice says the name and the tagline, "Today's Canadian news in under ten minutes."
+
+![Opening of the Canada in Ten episode for November 20, with the clock logo, the show name, the tagline and the date over an Ottawa background](../images/canada-news-opening.jpg "The opening of the November 20 episode")
+
+For the video thumbnail, Claude suggested the lead story's photo, the logo and the show name at the top left, the date in a red tag at the top right, and the lead story's headline in large type across the bottom. Here's the one for the November 20 episode, when the federal budget passed.
+
+![YouTube thumbnail for the November 20 episode, with the budget passing as the lead story](../images/canada-news-thumbnail.jpg "Thumbnail for the November 20 episode")
+
+The last manual chore was uploading. For every episode I had to upload the video, type the title, paste the description and upload the thumbnail by hand, and it was getting tedious. I asked if it could be automated. Claude suggested the YouTube Data API. A script now takes the video from the episode's folder and fills in the title, the description (the story list, the source links and a short "how this was made" note), the chapter markers and the thumbnail. The channel is [@CanadaInTen](https://www.youtube.com/@CanadaInTen).
+
+The show is clearly labelled as AI-made. Every description says that an AI assistant compiles the episode and that the narration is a synthetic voice, and the upload is flagged to YouTube as containing synthetic media.
 
 ## Limitations
 
