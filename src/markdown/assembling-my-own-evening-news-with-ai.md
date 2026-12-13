@@ -28,7 +28,7 @@ Here's what I think went wrong, roughly in the order it happened.
 
 **Opinion mixed with reporting:** For a long time newspapers kept opinion and editorializing in a dedicated Op-Ed section, *separate* from the reporting section. My feeling is that this line has blurred. A [2019 RAND study](https://www.rand.org/pubs/research_reports/RR2960.html) of U.S. news found that newspapers made a modest shift toward more subjective reporting after 2000. It also found that cable news is more subjective than broadcast TV news, and online news more than print. Readers don't easily tell the two apart either. In a [2018 Pew survey](https://www.pewresearch.org/journalism/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/), only 26 percent of Americans correctly identified all five factual statements, and people leaned toward calling statements that favored their side "factual".
 
-**Predictions:** Another kind of story I have become wary of is the prediction. "Expert says AI could take all jobs by 2030." "Analysts expect the Bank of Canada to hike interest rates." These kind of headlines have the shape of news but no event behind them. They're written to make you worry or hope, which is essentially clickbait. In my experience predictions nearly always turn out wrong, and nobody goes back to say so. I wrote about this in [AI Forecasts, Fear, and Focus](../ai-forecasts-fear-and-focus).
+**Predictions:** Another kind of story I have become wary of is the prediction. "Expert says AI could take all jobs by 2030." "Analysts expect the Bank of Canada to hike interest rates." These kinds of headlines have the shape of news but no event behind them. They're written to make you worry or hope, which is essentially clickbait. In my experience predictions nearly always turn out wrong, and nobody goes back to say so. I wrote about this in [AI Forecasts, Fear, and Focus](../ai-forecasts-fear-and-focus).
 
 **Declining trust:** The [Reuters Institute's 2025 Digital News Report for Canada](https://www.cem.ulaval.ca/wp-content/uploads/2025/06/dnrcanada2025e.pdf) found that 39 percent of Canadians trust most news most of the time, the lowest since Canada joined the survey in 2016 (the peak was 58 percent in 2018). 69 percent said they had limited their news exposure at least occasionally, up from 55 percent in 2017. Among those who avoid news, 51 percent said the news hurts their mood, 35 percent said they were worn out by the amount of it, and 30 percent said it was untrustworthy or biased.
 
@@ -73,7 +73,7 @@ That prompt was the starting point. Over several sessions Claude turned it into 
 
 **Collect**
 
-A script reads the feeds of over 100 sources listed in `sources.toml`. They come in two kinds. Most are news outlets: national broadcasters, newspapers, regional papers, French-language and other outlets. The rest are primary sources, which are the records themselves rather than someone's report of them. This includes: Statistics Canada releases, Bank of Canada announcements, and Supreme Court of Canada judgments. Political parties, unions and other organizations are also included for their official statements.
+A script reads the feeds of over 100 sources listed in `sources.toml`. They come in two kinds. Most are news outlets: national broadcasters, newspapers, regional papers, French-language and other outlets. The rest are primary sources, which are the records themselves rather than someone's report of them. These include Statistics Canada releases, Bank of Canada announcements, and Supreme Court of Canada judgments. Political parties, unions and other organizations are also included for their official statements.
 
 This is where the agent does more than summarize other people's reporting. Court rulings and statistics releases are long and dense, and most people don't have time to read them. The agent reads the ruling or release itself and checks the outlets' wording against it. For example, the November 27 episode covered the Supreme Court's decision on Quebec's Bill 21, the province's 2019 secularism law that bars some public employees from wearing religious symbols at work. Canadian Press described the provision the court struck down as a ban on religious symbols for members of the National Assembly. However, the agent also read the court's summary and the full reasons, and found that the struck provision is the rule against covering the face. The agent reported on this detail from the Supreme Court rather than the Canadian Press version.
 
@@ -103,7 +103,7 @@ Each story has one file holding all of its claims. A claim is `agreed` when an o
 
 **Search for other perspectives**
 
-Claude searches for the same story covered by multiple sources such as: French-language outlets, independent outlets, regional outlets where it happened, the parties, unions and companies involved (on their own sites), and official records (a court ruling, Hansard, Statistics Canada). It tries at least two phrasings for each and writes down what it found, or "none found" with the searches it tried. A check script stops the run when a story that rests on one outlet has no such record.
+When a story rests on a single owner, Claude looks for other perspectives: French-language outlets, independent outlets, regional outlets where it happened, the parties, unions and organizations involved (on their own sites), and official records (a court ruling, Hansard, Statistics Canada). It tries at least two phrasings before giving up on any of these, and writes down what it found, or "none found" with the searches it tried. A check script reports an error if a single-owner story is missing that record.
 
 **Write the narration**
 
@@ -117,9 +117,9 @@ When someone is quoted on screen, Claude looks for a licensed photo first, from 
 
 **Review**
 
-A subagent reviews the narration: It starts fresh with none of the first one's notes or reasoning, so it judges only what the first one wrote. It checks the narration against the rules and writes a report, and the main Claude session fixes what it finds.
+A subagent, a second Claude that starts fresh, then reviews the narration. It has none of the main session's notes or reasoning, so it judges only what is on the page. It checks the narration against the rules and writes a report, and the main session fixes what it finds.
 
-For example, in a story about a student march in Montreal. The draft said:
+For example, in a story about a student march in Montreal, the draft said:
 
 > ... five days of protest against government austerity measures, conditions in colleges and universities, and the cost of living.
 
@@ -135,7 +135,7 @@ Note the subtle but important change: "*what the organizers call government aust
 
 **Build**
 
-After the narration has been reviewed and updated, a text-to-speech (TTS) model reads it aloud. Claude looked at several free options and recommended [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small open model (about 82 million parameters, Apache 2.0 licence) that runs on my laptop with no cloud service. It reads the narration one sentence at a time and saves how long each sentence takes. Since the voice sometimes mispronounces names, each episode has a `pronunciations.json` that maps a words to their phoenetics, for example:
+After the narration has been reviewed and updated, a text-to-speech (TTS) model reads it aloud. Claude looked at several free options and recommended [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), a small open model (about 82 million parameters, Apache 2.0 licence) that runs on my laptop with no cloud service. It reads the narration one sentence at a time and saves how long each sentence takes. Since the voice sometimes mispronounces names, each episode has a `pronunciations.json` that maps words to their phonetic spellings, for example:
 
 ```json
 {
