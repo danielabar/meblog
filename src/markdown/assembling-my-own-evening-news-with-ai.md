@@ -20,15 +20,15 @@ For the last few years I wondered whether I could make a version of that old eve
 
 Before getting into how the video gets made, let's take a few steps back and look at how reporting and watching the news has changed over the past few decades.
 
-**24-hour news:** CNN launched on June 1, 1980, as the first 24-hour news network, and it became the model during the [1991 Gulf War](https://www.mediapost.com/publications/article/352064/continuous-cable-news-was-created-40-years-ago-thi.html). Canada followed: [CBC Newsworld in 1989](https://amp.cbc.ca/archives/when-cbc-newsworld-launched-in-1989-1.4763338) and the CTV news channel in 1997. Fox News and MSNBC both arrived in 1996. A channel that is on all day needs something to say all day, even when nothing new has happened.
+**24-hour news:** CNN launched on June 1, 1980, as the first 24-hour news network, and its [1991 Gulf War](https://www.ebsco.com/research-starters/business-and-management/cable-news-network-cnn) coverage changed how TV news was reported. Canada followed: [CBC Newsworld in 1989](https://amp.cbc.ca/archives/when-cbc-newsworld-launched-in-1989-1.4763338) and the CTV news channel in 1997. Fox News and MSNBC both arrived in 1996. A channel that is on all day needs something to say all day, even when nothing new has happened.
 
-**9/11:** The attacks on September 11, 2001, changed how many people watched. Cable news audiences [jumped](https://www.upi.com/Odd_News/2001/10/03/News-from-the-entertainment-capital/67611002137963/) and the habit of [checking in at set times](https://www.yahoo.com/lifestyle/9-11-attacks-upended-appointment-040100425.html) began to give way to leaving the news on.
+**9/11:** The attacks on September 11, 2001, [upended the old model](https://www.yahoo.com/lifestyle/9-11-attacks-upended-appointment-040100425.html) of news at appointed times and pushed TV further toward nonstop coverage. Cable news audiences [jumped](https://www.upi.com/Odd_News/2001/10/03/News-from-the-entertainment-capital/67611002137963/) that fall.
 
 **The internet, social media, smartphones, unlimited data:** Facebook introduced the [News Feed in 2006](https://digiday.com/publishers/showing-people-want-timeline-facebooks-recent-news-feed-tweaks/) and the Like button in 2009. The iPhone arrived in 2007. A story could now reach you wherever you were, all day, and every outlet was competing with every other outlet, and with your friends' posts, for the same few seconds of attention. A [2017 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514704) of more than half a million tweets found that each moral-emotional word in a message raised how much it was shared by about 20 percent. A [2018 study in *Science*](https://mitsloan.mit.edu/press/false-news-spreads-widely-and-easily) found that false news spread farther and faster than true news on Twitter. The incentive to alarm or anger people got baked into the system.
 
 **Opinion mixed with reporting:** For a long time newspapers kept opinion and editorializing in a dedicated Op-Ed section, *separate* from the reporting section. My feeling is that this line has blurred. A [2019 RAND study](https://www.rand.org/pubs/research_reports/RR2960.html) of U.S. news found that newspapers made a modest shift toward more subjective reporting after 2000. It also found that cable news is more subjective than broadcast TV news, and online news more than print. Readers don't easily tell the two apart either. In a [2018 Pew survey](https://www.pewresearch.org/journalism/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/), only 26 percent of Americans correctly identified all five factual statements, and people leaned toward calling statements that favored their side "factual".
 
-**Predictions:** Another kind of story I have become wary of is the prediction. "Expert says AI could take all jobs by 2030." "Analysts expect the Bank of Canada to hike interest rates." These kinds of headlines have the shape of news but no event behind them. They're written to make you worry or hope, which is essentially clickbait. In my experience predictions nearly always turn out wrong, and nobody goes back to say so. I wrote about this in [AI Forecasts, Fear, and Focus](../ai-forecasts-fear-and-focus).
+**Predictions:** Another kind of story I have become wary of is the prediction. "Expert says AI could take all jobs by 2030." "Analysts expect the Bank of Canada to hike interest rates." These kinds of headlines have the shape of news but no event behind them. They're written to make you worry or hope, which is essentially clickbait. Research on expert forecasting, most notably [Philip Tetlock's](https://press.princeton.edu/books/hardcover/9780691178288/expert-political-judgment), has found that experts are often no better than chance at predicting the future, yet it's rare to see anyone go back and check. I wrote about this in [AI Forecasts, Fear, and Focus](../ai-forecasts-fear-and-focus).
 
 **Declining trust:** The [Reuters Institute's 2025 Digital News Report for Canada](https://www.cem.ulaval.ca/wp-content/uploads/2025/06/dnrcanada2025e.pdf) found that 39 percent of Canadians trust most news most of the time, the lowest since Canada joined the survey in 2016 (the peak was 58 percent in 2018). 69 percent said they had limited their news exposure at least occasionally, up from 55 percent in 2017. Among those who avoid news, 51 percent said the news hurts their mood, 35 percent said they were worn out by the amount of it, and 30 percent said it was untrustworthy or biased.
 
@@ -38,15 +38,15 @@ I was one of those people. I had tuned out almost all news except tech. If you o
 
 One day I discovered [The NewsWorthy](https://www.thenewsworthy.com/), a podcast whose tagline is "fast, fair, fun". The host is a former TV news reporter who left a ten-year career in 2017 to start it. The episodes are under ten minutes, they try to cover more than one side of a story, and they do not tell you what you should think.
 
-Another influence is Paula Pant's podcast Afford Anything, in particular the monthly [First Friday episodes](https://affordanything.com/episodes/?search=%22First+Friday%22). They start from official numbers, such as the Bureau of Labor Statistics jobs report, and explain what the numbers mean without using them to alarm.
+Another influence is Paula Pant's podcast Afford Anything, in particular the monthly [First Friday episodes](https://affordanything.com/episodes/). They start from official numbers, such as the Bureau of Labor Statistics jobs report, and explain what the numbers mean without using them to alarm.
 
 The third is [Tech Brew Ride Home](https://www.techbrew.com/welcome), a daily tech news show that comes out in the late afternoon, after the day's headlines are out, so you can catch up on the way home from work. You hear what happened, and then you are all caught up for the day.
 
-What all three gave me was a feeling I had not had from news in a long time: being calmly and efficiently informed. However, all three are focused on the United States. I looked for a Canadian equivalent and couldn't find it.
+What these shows gave me was a feeling I had not had from news in a long time: being calmly and efficiently informed. However, they're focused on the United States. I looked for a Canadian equivalent and couldn't find it.
 
 ## Idea
 
-Since I couldn't find a Canadian version, I thought about making one myself. But a fair, just-the-facts summary needs many sources: outlets with different viewpoints, plus primary sources like Statistics Canada data, court decisions and parliamentary votes. Collecting and comparing all of that every day would be a full-time job, and I didn't have the time. Then, in the last year, AI agents became capable enough to take on big projects. I realized an agent might be able to do this work. And while I was at it, why not make it a video, with illustrations to go along with the stories?
+Since I couldn't find a Canadian version, I thought about making one myself. But a fair, just-the-facts summary needs many sources: outlets with different viewpoints, plus primary sources like Statistics Canada data, court decisions and parliamentary votes. Collecting and comparing all of that every day would be a full-time job, and I didn't have the time. But in the past few years, AI agents became capable enough to take on big projects. I realized an agent might be able to do this work. And while I was at it, why not make it a video, with illustrations to go along with the stories?
 
 So I wrote a prompt describing the show I wanted and gave it to Claude Code (Opus 5.5, medium effort). Here is a trimmed down version:
 
@@ -65,7 +65,7 @@ So I wrote a prompt describing the show I wanted and gave it to Claude Code (Opu
 > - heavy bias towards one side or the other
 > - trying to influence readers opinion rather than stating facts
 
-For the visuals I suggested photos of the locations being covered, and a map of Canada that highlights the region where a story is unfolding and then zooms in closer.
+For the visuals I suggested photos of the locations being covered, and a map of Canada that highlights the region where a story is unfolding.
 
 ## How It Works
 
@@ -73,7 +73,7 @@ That prompt was the starting point. Over several sessions Claude turned it into 
 
 **Collect**
 
-A script reads the feeds of over 100 sources listed in `sources.toml`. They come in two kinds. Most are news outlets: national broadcasters, newspapers, regional papers, French-language and other outlets. The rest are primary sources, which are the records themselves rather than someone's report of them. These include Statistics Canada releases, Bank of Canada announcements, and Supreme Court of Canada judgments. Political parties, unions and other organizations are also included for their official statements.
+A script reads the feeds of over 100 sources listed in `sources.toml`. They come in two kinds. Most are news outlets: national broadcasters, newspapers, and regional papers. The rest are primary sources, which are the records themselves rather than someone's report of them. These include Statistics Canada releases, Bank of Canada announcements, and Supreme Court of Canada judgments. Political parties, unions and other organizations are also included for their official statements.
 
 This is where the agent does more than summarize other people's reporting. Court rulings and statistics releases are long and dense, and most people don't have time to read them. The agent reads the ruling or release itself and checks the outlets' wording against it. For example, the November 27 episode covered the Supreme Court's decision on Quebec's Bill 21, the province's 2019 secularism law that bars some public employees from wearing religious symbols at work. Canadian Press described the provision the court struck down as a ban on religious symbols for members of the National Assembly. However, the agent also read the court's summary and the full reasons, and found that the struck provision is the rule against covering the face. The agent reported on this detail from the Supreme Court rather than the Canadian Press version.
 
@@ -81,9 +81,8 @@ This is where the agent does more than summarize other people's reporting. Court
 
 From everything collected, Claude picks the day's stories, usually eight or nine: national first, then provincial and municipal, with a spread across provinces. Its rules decide what runs:
 - A story needs an official record or two independent owners. Two outlets with the same owner count as one, and wire copy counts as one however many sites print it.
-- Only today's news, and nothing repeated from the last three days unless there is a real update.
-- Facts that happened, not forecasts. A scheduled event can be stated as scheduled, such as a vote on the calendar.
-- A local crime runs only if it is bigger than a local event and covered by multiple sources.
+- Report on facts that happened, not forecasts. A scheduled event can be stated as scheduled, such as an upcoming election..
+- A local crime stories is included only if it is bigger than a strictly local event and covered by multiple sources.
 
 **Record claims**
 
@@ -108,7 +107,7 @@ A claim is one fact the narration will state, such as who said what, a number, o
 }
 ```
 
-Each story has one file holding all of its claims. A claim is `agreed` when an official record or two outlets with different owners support it, and `single` when only one does. Something a person or group said about their own actions or plans stays `single` even if several outlets quote it, because it all comes from one speaker. A `single` claim is worded as what that person or group said, never as plain fact.
+A claim is `agreed` when an official record or two outlets with different owners support it, and `single` when only one does. Something a person or group said about their own actions or plans stays `single` even if several outlets quote it, because it all comes from one speaker. A `single` claim is worded as what that person or group said, never as plain fact.
 
 **Search for other perspectives**
 
@@ -203,11 +202,11 @@ The show is clearly labelled as AI-made. Every description says that an AI assis
 
 ## Limitations
 
-This process has some shortcomings. It mostly reads what free web pages will serve. Many outlets are behind a paywall, so for those it often gets the headline and not much else. Paying for some subscriptions would give it more to choose from.
+This process has some shortcomings. It mostly reads what free web pages will serve. Many outlets are behind a paywall, so for those it often gets the headline and not much else. Paying for some subscriptions would give it more to choose from, which I may consider for the future.
 
-The rule that every story needs an official record or two separate outlets keeps out things that rest on one outlet's word. The same rule can also drop a real story that only one reporter has covered so far.
+The rule that every story needs an official record or two separate outlets keeps out things that rest on one outlet's word. This rule could drop a breaking news story that only one reporter has covered so far.
 
-I watch each video before making it public, but I don't double-check every claim. That's left to the AI agents, so mistakes can still get through.
+I review each video before making it public, but I don't double-check every claim. That's left to the AI agents, so mistakes can still get through.
 
 ## Ten Minutes a Day
 
