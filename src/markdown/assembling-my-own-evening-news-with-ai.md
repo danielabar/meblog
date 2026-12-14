@@ -10,7 +10,7 @@ related:
   - "Building an AI Blog Editor with Claude Skills"
 ---
 
-There used to be a simple way to keep up with the news. After work, around 6 or 11, you turned on the TV to the evening news and in under half an hour you had a broad idea of what had happened that day. Then the program ended, and you didn't need to look again until the same time next day.
+There used to be a simple way to keep up with the news. After work, around 6 or 11, you turned on the evening news, and in under half an hour had a broad idea of what had happened that day. Then the program ended, and there was no need to look again until the next day.
 
 Now news is available and pushed 24/7, on smartphones and social media. A lot of what looks like news is written to get a click, rather than to inform. I may be looking at the past with rose-tinted glasses, but I seem to recall the news of decades past being primarily to inform, and stating multiple viewpoints, leaving it up to the audience to decide what to think. Things feel very different now.
 
