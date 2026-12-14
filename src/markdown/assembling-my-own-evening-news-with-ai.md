@@ -12,7 +12,7 @@ related:
 
 There used to be a simple way to keep up with the news. After work, around 6 or 11, you turned on the TV to the evening news and in under half an hour you had a broad idea of what had happened that day. Then the program ended, and you didn't need to look again until the same time next day.
 
-Now news is available and pushed 24/7, on smart phones and social media. A lot of what looks like news is written to get a click, rather than to inform. I may be looking at the past with rose-tinted glasses, but I seem to recall the news of decades past being primarily to inform, and stating multiple viewpoints, leaving it up to the audience to decide what to think. Things feel very different now.
+Now news is available and pushed 24/7, on smartphones and social media. A lot of what looks like news is written to get a click, rather than to inform. I may be looking at the past with rose-tinted glasses, but I seem to recall the news of decades past being primarily to inform, and stating multiple viewpoints, leaving it up to the audience to decide what to think. Things feel very different now.
 
 For the last few years I wondered whether I could make a version of that old evening news myself. Now I have. It's a daily 10-minute video about the news in Canada. An AI agent reads many sources, summarizes the day's stories, and builds the video using scripts it wrote. This post explains why I wanted it and how it works.
 
@@ -24,7 +24,7 @@ Before getting into how the video gets made, let's take a few steps back and loo
 
 **9/11:** The attacks on September 11, 2001, changed how many people watched. Cable news audiences [jumped](https://www.upi.com/Odd_News/2001/10/03/News-from-the-entertainment-capital/67611002137963/) and the habit of [checking in at set times](https://www.yahoo.com/lifestyle/9-11-attacks-upended-appointment-040100425.html) began to give way to leaving the news on.
 
-**The internet, social media, smart phones, unlimited data:** Facebook introduced the [News Feed in 2006](https://digiday.com/publishers/showing-people-want-timeline-facebooks-recent-news-feed-tweaks/) and the Like button in 2009. The iPhone arrived in 2007. A story could now reach you wherever you were, all day, and every outlet was competing with every other outlet, and with your friends' posts, for the same few seconds of attention. A [2017 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514704) of more than half a million tweets found that each moral-emotional word in a message raised how much it was shared by about 20 percent. A [2018 study in *Science*](https://mitsloan.mit.edu/press/false-news-spreads-widely-and-easily) found that false news spread farther and faster than true news on Twitter. The incentive to alarm or anger people got baked into the system.
+**The internet, social media, smartphones, unlimited data:** Facebook introduced the [News Feed in 2006](https://digiday.com/publishers/showing-people-want-timeline-facebooks-recent-news-feed-tweaks/) and the Like button in 2009. The iPhone arrived in 2007. A story could now reach you wherever you were, all day, and every outlet was competing with every other outlet, and with your friends' posts, for the same few seconds of attention. A [2017 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5514704) of more than half a million tweets found that each moral-emotional word in a message raised how much it was shared by about 20 percent. A [2018 study in *Science*](https://mitsloan.mit.edu/press/false-news-spreads-widely-and-easily) found that false news spread farther and faster than true news on Twitter. The incentive to alarm or anger people got baked into the system.
 
 **Opinion mixed with reporting:** For a long time newspapers kept opinion and editorializing in a dedicated Op-Ed section, *separate* from the reporting section. My feeling is that this line has blurred. A [2019 RAND study](https://www.rand.org/pubs/research_reports/RR2960.html) of U.S. news found that newspapers made a modest shift toward more subjective reporting after 2000. It also found that cable news is more subjective than broadcast TV news, and online news more than print. Readers don't easily tell the two apart either. In a [2018 Pew survey](https://www.pewresearch.org/journalism/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/), only 26 percent of Americans correctly identified all five factual statements, and people leaned toward calling statements that favored their side "factual".
 
@@ -122,7 +122,7 @@ Claude writes each story sentence by sentence in plain spoken words, with number
 
 **Photos**
 
-When someone is quoted on screen, Claude looks for a licensed photo first, from Wikipedia and Wikimedia Commons. If that fails, or the photo is old, it falls back to DuckDuckGo image search. If a company is being referred to it will search for their official logo to display.
+When someone is quoted on screen, Claude looks for a licensed photo first, from Wikipedia and Wikimedia Commons. If that fails, or the photo is old, it falls back to DuckDuckGo image search. If a company is being referred to, it will search for their official logo to display.
 
 **Review**
 
